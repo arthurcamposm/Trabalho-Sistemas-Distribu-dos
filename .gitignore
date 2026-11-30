@@ -1,0 +1,29 @@
+# Variáveis de ambiente
+.env
+*.env
+.env.*
+!.env.example
+
+# Python / Cache / Ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Pesos e modelos de Visão Computacional / ML
+*.pt
+*.pth
+*.onnx
+
+# Volumes e dados locais de serviços
+data/
+pgdata/
+swdata/
+
+# IDEs e Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
