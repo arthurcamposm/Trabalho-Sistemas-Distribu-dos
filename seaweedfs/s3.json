@@ -1,0 +1,29 @@
+{
+  "identities": [
+    {
+      "name": "escrita",
+      "credentials": [
+        {
+          "accessKey": "troque_esta_write_access_key",
+          "secretKey": "troque_esta_write_secret_key"
+        }
+      ],
+      "actions": [
+        "Write:fotos"
+      ]
+    },
+    {
+      "name": "leitura",
+      "credentials": [
+        {
+          "accessKey": "troque_esta_read_access_key",
+          "secretKey": "troque_esta_read_secret_key"
+        }
+      ],
+      "actions": [
+        "Read:fotos",
+        "List:fotos"
+      ]
+    }
+  ]
+}
